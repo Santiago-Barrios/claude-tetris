@@ -134,6 +134,23 @@ body {
   letter-spacing: 1px;
 }
 
+.skin-select {
+  background: var(--panel-bg);
+  color: var(--fg);
+  border: 1px solid var(--panel-border);
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 12px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.skin-select:hover,
+.skin-select:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
 #next-canvas {
   display: block;
   border: 1px solid var(--panel-border);
