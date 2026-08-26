@@ -49,7 +49,50 @@
       <div class="overlay-box">
         <p id="overlay-title">GAME OVER</p>
         <p id="overlay-score"></p>
+
+        <div id="save-score-section" class="save-score-section hidden">
+          <input type="text" id="player-name-input" maxlength="12" value="JUGADOR" aria-label="Nombre del jugador" />
+          <button id="save-score-btn">Guardar</button>
+        </div>
+
+        <div class="highscore-panel">
+          <h3>Mejores puntuaciones</h3>
+          <table class="highscore-table">
+            <thead>
+              <tr><th>Nombre</th><th>Puntos</th><th>Líneas</th></tr>
+            </thead>
+            <tbody id="gameover-highscore-body"></tbody>
+          </table>
+          <div class="records-row">
+            <span>Mejor combo: <strong id="gameover-best-combo">0</strong></span>
+            <span>Máx. líneas de una vez: <strong id="gameover-max-lines">0</strong></span>
+          </div>
+        </div>
+
         <button id="restart-btn">Reiniciar</button>
+      </div>
+    </div>
+
+    <div id="start-screen" class="overlay">
+      <div class="overlay-box">
+        <p id="start-title">TETRIS</p>
+
+        <div class="highscore-panel">
+          <h3>Mejores puntuaciones</h3>
+          <table class="highscore-table">
+            <thead>
+              <tr><th>Nombre</th><th>Puntos</th><th>Líneas</th></tr>
+            </thead>
+            <tbody id="start-highscore-body"></tbody>
+          </table>
+          <div class="records-row">
+            <span>Mejor combo: <strong id="start-best-combo">0</strong></span>
+            <span>Máx. líneas de una vez: <strong id="start-max-lines">0</strong></span>
+          </div>
+          <button id="reset-scores-btn" class="secondary-btn">Resetear récords</button>
+        </div>
+
+        <button id="play-btn">Jugar</button>
       </div>
     </div>
   </div>
